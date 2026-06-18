@@ -1,0 +1,634 @@
+{
+  "version": "2.0",
+  "last_updated": "2026-06-18",
+  "total_resources": 0,
+  "categories": [
+    {
+      "id": "username",
+      "title": "Username Search",
+      "icon": "fa-user",
+      "description": "Tools to search and track usernames across platforms",
+      "tags": ["usernames", "identity", "social"],
+      "count": 0,
+      "resources": [
+        { "name": "WhatsMyName", "url": "https://whatsmyname.app/", "description": "Universal username search across multiple platforms", "cost": "Free", "platform": "web", "tags": ["username", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Namechk", "url": "https://namechk.com/", "description": "Check username availability across social networks", "cost": "Free", "platform": "web", "tags": ["username", "availability"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "NameCheckr", "url": "https://www.namecheckr.com/", "description": "Username availability checker", "cost": "Free", "platform": "web", "tags": ["username", "check"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "UserSearch", "url": "https://usersearch.org/", "description": "Social media user search engine", "cost": "Free", "platform": "web", "tags": ["username", "social"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Check Usernames", "url": "http://checkusernames.com/", "description": "Check username availability", "cost": "Free", "platform": "web", "tags": ["username", "check"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Instant Username Search", "url": "https://instantusername.com/", "description": "Real-time username search across platforms", "cost": "Free", "platform": "web", "tags": ["username", "realtime"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Keybase", "url": "https://keybase.io/", "description": "Identity verification and encrypted communication", "cost": "Free", "platform": "web", "tags": ["identity", "encryption", "verify"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Sherlock", "url": "https://github.com/sherlock-project/sherlock", "description": "CLI tool to find usernames across social networks", "cost": "Free", "platform": "CLI", "tags": ["username", "osint", "social", "python"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Social Analyzer", "url": "https://github.com/qeeqbox/social-analyzer", "description": "Social media account analyzer", "cost": "Free", "platform": "CLI", "tags": ["social", "analysis", "python"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Maigret", "url": "https://github.com/soxoj/maigret", "description": "Username intelligence gathering tool", "cost": "Free", "platform": "CLI", "tags": ["username", "intel", "python"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Blackbird", "url": "https://github.com/p1ngul1n0/blackbird", "description": "Username search across platforms", "cost": "Free", "platform": "CLI", "tags": ["username", "search", "python"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "MIT PGP Key Server", "url": "http://pgp.mit.edu/", "description": "PGP public key directory", "cost": "Free", "platform": "web", "tags": ["pgp", "keys", "crypto"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "email",
+      "title": "Email Investigation",
+      "icon": "fa-envelope",
+      "description": "Email search, verification, and breach checking tools",
+      "tags": ["email", "identity", "breach"],
+      "count": 0,
+      "resources": [
+        { "name": "Hunter", "url": "https://hunter.io/", "description": "Email address search and verification", "cost": "Freemium", "platform": "web", "tags": ["email", "search", "verify"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Epieos", "url": "https://epieos.com/", "description": "Email OSINT Lookup tool", "cost": "Free", "platform": "web", "tags": ["email", "osint", "lookup"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "ThatsThem Reverse Email", "url": "https://thatsthem.com/reverse-email-lookup", "description": "Reverse email lookup", "cost": "Free", "platform": "web", "tags": ["email", "reverse", "people"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Have I Been Pwned", "url": "https://haveibeenpwned.com/", "description": "Check if email was in a data breach", "cost": "Free", "platform": "web", "tags": ["email", "breach", "security"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "DeHashed", "url": "https://dehashed.com/", "description": "Data breach search engine", "cost": "Freemium", "platform": "web", "tags": ["breach", "email", "password"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "GHunt", "url": "https://github.com/mxrch/GHunt", "description": "Google account investigation tool", "cost": "Free", "platform": "CLI", "tags": ["google", "account", "osint", "python"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "theHarvester", "url": "https://github.com/laramies/theHarvester", "description": "Email & domain intelligence gathering", "cost": "Free", "platform": "CLI", "tags": ["email", "domain", "osint", "python"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "VoilaNorbert", "url": "https://www.voilanorbert.com/", "description": "Find email addresses from names", "cost": "Freemium", "platform": "web", "tags": ["email", "find", "people"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "EmailRep", "url": "https://emailrep.io/", "description": "Email reputation and risk assessment", "cost": "Free", "platform": "web", "tags": ["email", "reputation", "risk"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "MailboxValidator", "url": "https://www.mailboxvalidator.com/demo", "description": "Email validation and verification", "cost": "Freemium", "platform": "web", "tags": ["email", "verify", "validate"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "MxToolbox", "url": "http://mxtoolbox.com/", "description": "Email server and DNS diagnostics", "cost": "Free", "platform": "web", "tags": ["email", "dns", "diagnostics"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Hudson Rock", "url": "https://www.hudsonrock.com/threat-intelligence-cybercrime-tools", "description": "Cybercrime threat intelligence and breach data", "cost": "Free", "platform": "web", "tags": ["threat", "intel", "breach"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Skymem", "url": "http://www.skymem.info/", "description": "Email address search", "cost": "Free", "platform": "web", "tags": ["email", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Email Permutator", "url": "http://metricsparrow.com/toolkit/email-permutator/", "description": "Generate common email format variations", "cost": "Free", "platform": "web", "tags": ["email", "generator", "format"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Phonebook.cz", "url": "https://phonebook.cz/", "description": "Public database search", "cost": "Free", "platform": "web", "tags": ["email", "phone", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "OSINT Industries", "url": "https://osint.industries/", "description": "Advanced OSINT investigation platform", "cost": "Freemium", "platform": "web", "tags": ["osint", "email", "social"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "GitMails", "url": "https://github.com/bigyg1995/GitMails", "description": "Extract emails from GitHub repositories", "cost": "Free", "platform": "CLI", "tags": ["github", "email", "extract"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "domain",
+      "title": "Domain Analysis",
+      "icon": "fa-globe",
+      "description": "WHOIS, DNS, subdomain discovery, and domain intelligence",
+      "tags": ["domain", "dns", "whois", "infrastructure"],
+      "count": 0,
+      "resources": [
+        { "name": "DomainTools Whois", "url": "http://whois.domaintools.com/", "description": "Comprehensive WHOIS lookup", "cost": "Freemium", "platform": "web", "tags": ["whois", "domain", "lookup"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "SecurityTrails", "url": "https://securitytrails.com/", "description": "DNS history and domain intelligence", "cost": "Freemium", "platform": "web", "tags": ["dns", "domain", "history"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Shodan", "url": "https://www.shodan.io/", "description": "Internet-connected device search engine", "cost": "Freemium", "platform": "web", "tags": ["network", "device", "search", "iot"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Censys", "url": "https://censys.io/", "description": "Network device and certificate search", "cost": "Free", "platform": "web", "tags": ["network", "certificate", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "crt.sh", "url": "https://crt.sh/", "description": "Certificate transparency log search", "cost": "Free", "platform": "web", "tags": ["certificate", "ssl", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "ViewDNS.info", "url": "http://viewdns.info/", "description": "Multiple DNS and domain tools", "cost": "Free", "platform": "web", "tags": ["dns", "domain", "tools"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "DNSDumpster", "url": "https://dnsdumpster.com/", "description": "DNS recon and domain research", "cost": "Free", "platform": "web", "tags": ["dns", "recon", "domain"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "urlscan.io", "url": "https://urlscan.io/", "description": "Website URL and domain scanner", "cost": "Free", "platform": "web", "tags": ["url", "scan", "security"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "BuiltWith", "url": "http://builtwith.com/", "description": "Website technology stack profiler", "cost": "Freemium", "platform": "web", "tags": ["tech", "stack", "profiling"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Wappalyzer", "url": "https://wappalyzer.com/", "description": "Website technology identification", "cost": "Free", "platform": "extension", "tags": ["tech", "identify", "browser"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Sublist3r", "url": "https://github.com/aboul3la/Sublist3r", "description": "Fast subdomain enumeration tool", "cost": "Free", "platform": "CLI", "tags": ["subdomain", "dns", "python"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Amass", "url": "https://github.com/OWASP/Amass", "description": "In-depth DNS enumeration and network mapping", "cost": "Free", "platform": "CLI", "tags": ["dns", "enumeration", "mapping"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Subfinder", "url": "https://github.com/projectdiscovery/subfinder", "description": "Passive subdomain discovery", "cost": "Free", "platform": "CLI", "tags": ["subdomain", "discovery", "passive"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "DNSRecon", "url": "https://github.com/darkoperator/dnsrecon", "description": "DNS enumeration script", "cost": "Free", "platform": "CLI", "tags": ["dns", "enumeration", "python"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Recon-ng", "url": "https://github.com/lanmaster53/recon-ng", "description": "Full-featured reconnaissance framework", "cost": "Free", "platform": "CLI", "tags": ["recon", "framework", "osint"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "DNSTwist", "url": "https://github.com/elceef/dnstwist", "description": "Domain typo-squatting detection", "cost": "Free", "platform": "CLI", "tags": ["typo", "squatting", "domain", "python"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Whoisology", "url": "https://whoisology.com/", "description": "Advanced Whois history analysis", "cost": "Freemium", "platform": "web", "tags": ["whois", "history", "domain"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Robtex", "url": "https://www.robtex.com/", "description": "DNS and IP intelligence", "cost": "Free", "platform": "web", "tags": ["dns", "ip", "intel"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "ip",
+      "title": "IP & Network Intelligence",
+      "icon": "fa-network-wired",
+      "description": "IP address lookup, geolocation, network recon, and wireless mapping",
+      "tags": ["ip", "network", "geolocation"],
+      "count": 0,
+      "resources": [
+        { "name": "Shodan", "url": "https://www.shodan.io/", "description": "Internet device & service search engine", "cost": "Freemium", "platform": "web", "tags": ["device", "search", "network"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Censys", "url": "https://censys.io/", "description": "Network asset discovery and monitoring", "cost": "Free", "platform": "web", "tags": ["network", "discovery", "certificate"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "ZoomEye", "url": "https://www.zoomeye.org/", "description": "Cybersecurity search engine", "cost": "Free", "platform": "web", "tags": ["network", "search", "security"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "AbuseIPDB", "url": "https://www.abuseipdb.com/", "description": "IP address abuse database", "cost": "Free", "platform": "web", "tags": ["abuse", "ip", "report"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "VirusTotal", "url": "https://www.virustotal.com/", "description": "File and URL/IP analysis", "cost": "Free", "platform": "web", "tags": ["malware", "scan", "ip", "file"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "IPLocation.net", "url": "https://www.iplocation.net/", "description": "IP geolocation lookup", "cost": "Free", "platform": "web", "tags": ["ip", "geolocation", "lookup"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "IPVoid", "url": "http://www.ipvoid.com/", "description": "IP reputation and blacklist check", "cost": "Free", "platform": "web", "tags": ["ip", "reputation", "blacklist"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "GreyNoise", "url": "https://viz.greynoise.io/", "description": "Internet noise and threat analysis", "cost": "Free", "platform": "web", "tags": ["threat", "noise", "ip"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "BinaryEdge", "url": "https://www.binaryedge.io/", "description": "Internet security scanning platform", "cost": "Freemium", "platform": "web", "tags": ["scan", "security", "network"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Onyphe", "url": "https://www.onyphe.io/", "description": "Cyber data collection and search", "cost": "Free", "platform": "web", "tags": ["cyber", "data", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "DB-IP", "url": "https://db-ip.com/", "description": "IP geolocation database", "cost": "Freemium", "platform": "web", "tags": ["ip", "geolocation", "database"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "WiGLE", "url": "https://wigle.net/", "description": "Wireless network mapping and location", "cost": "Free", "platform": "web", "tags": ["wifi", "wireless", "mapping"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Hurricane Electric BGP", "url": "http://bgp.he.net/", "description": "BGP routing and ASN information", "cost": "Free", "platform": "web", "tags": ["bgp", "asn", "routing"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Team Cymru IP to ASN", "url": "https://asn.cymru.com/", "description": "IP to ASN mapping", "cost": "Free", "platform": "web", "tags": ["ip", "asn", "mapping"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "OpenCellID", "url": "https://opencellid.org/", "description": "Worldwide cell tower database", "cost": "Free", "platform": "web", "tags": ["cell", "tower", "location"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "IPQualityScore", "url": "https://www.ipqualityscore.com/", "description": "IP fraud detection and reputation", "cost": "Freemium", "platform": "web", "tags": ["ip", "fraud", "reputation"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "social",
+      "title": "Social Media Intelligence",
+      "icon": "fa-share-alt",
+      "description": "Cross-platform social media monitoring, analysis, and search",
+      "tags": ["social", "monitoring", "analysis"],
+      "count": 0,
+      "resources": [
+        { "name": "Social Searcher", "url": "https://www.social-searcher.com/", "description": "Free social media search engine", "cost": "Free", "platform": "web", "tags": ["social", "search", "monitor"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Social Blade", "url": "https://socialblade.com/", "description": "Social media analytics and statistics", "cost": "Free", "platform": "web", "tags": ["analytics", "stats", "social"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Social Bearing", "url": "https://socialbearing.com/", "description": "Twitter/X analytics and insights", "cost": "Free", "platform": "web", "tags": ["twitter", "analytics", "social"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Followerwonk", "url": "https://moz.com/followerwonk/", "description": "Twitter/X follower analytics", "cost": "Freemium", "platform": "web", "tags": ["twitter", "analytics", "followers"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Twitonomy", "url": "http://www.twitonomy.com/", "description": "In-depth Twitter analytics", "cost": "Freemium", "platform": "web", "tags": ["twitter", "analytics", "tweets"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "TweetDeck", "url": "https://tweetdeck.twitter.com/", "description": "Twitter/X power user dashboard", "cost": "Free", "platform": "web", "tags": ["twitter", "dashboard", "realtime"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Reddit Search", "url": "https://www.reddit.com/search/", "description": "Search Reddit posts and comments", "cost": "Free", "platform": "web", "tags": ["reddit", "search", "community"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Reddit Metrics", "url": "http://redditmetrics.com/", "description": "Reddit subreddit analytics", "cost": "Free", "platform": "web", "tags": ["reddit", "analytics", "subreddit"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Buzzsumo", "url": "https://buzzsumo.com/", "description": "Content performance analysis", "cost": "Freemium", "platform": "web", "tags": ["content", "analysis", "trending"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Mention", "url": "https://mention.com/", "description": "Social media mention monitoring", "cost": "Freemium", "platform": "web", "tags": ["monitoring", "mentions", "brand"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "FB Lookup ID", "url": "https://lookup-id.com/", "description": "Find Facebook profile/Page ID", "cost": "Free", "platform": "web", "tags": ["facebook", "id", "lookup"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "LinkedIn Sales Navigator", "url": "https://www.linkedin.com/", "description": "Advanced LinkedIn search and leads", "cost": "Paid", "platform": "web", "tags": ["linkedin", "search", "professional"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Talkwalker Alerts", "url": "https://www.talkwalker.com/alerts", "description": "Social media monitoring and alerts", "cost": "Free", "platform": "web", "tags": ["alerts", "monitoring", "social"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Tagboard", "url": "https://tagboard.com/", "description": "Hashtag search across social platforms", "cost": "Free", "platform": "web", "tags": ["hashtag", "search", "social"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Trendsmap", "url": "http://trendsmap.com/", "description": "Twitter trending topics by location", "cost": "Free", "platform": "web", "tags": ["twitter", "trends", "location"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "TikTok Search", "url": "https://www.tiktok.com/", "description": "Search TikTok content and users", "cost": "Free", "platform": "web", "tags": ["tiktok", "video", "search"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "media",
+      "title": "Images, Video & Documents",
+      "icon": "fa-photo-video",
+      "description": "Reverse image search, facial recognition, EXIF extraction, and document analysis",
+      "tags": ["image", "video", "forensics", "document"],
+      "count": 0,
+      "resources": [
+        { "name": "Google Images", "url": "https://images.google.com/", "description": "Reverse image search by Google", "cost": "Free", "platform": "web", "tags": ["image", "search", "reverse"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "TinEye", "url": "https://tineye.com/", "description": "Reverse image search engine", "cost": "Free", "platform": "web", "tags": ["image", "reverse", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Yandex Images", "url": "https://yandex.com/images/", "description": "Russian reverse image search", "cost": "Free", "platform": "web", "tags": ["image", "search", "reverse"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "PimEyes", "url": "https://pimeyes.com/", "description": "Face recognition search engine", "cost": "Freemium", "platform": "web", "tags": ["face", "recognition", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Bing Images", "url": "http://www.bing.com/images", "description": "Microsoft's visual search engine", "cost": "Free", "platform": "web", "tags": ["image", "search", "visual"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Baidu Images", "url": "http://shitu.baidu.com/", "description": "Chinese reverse image search", "cost": "Free", "platform": "web", "tags": ["image", "search", "chinese"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "SauceNAO", "url": "https://saucenao.com/", "description": "Image source search for anime/fanart", "cost": "Free", "platform": "web", "tags": ["image", "source", "anime"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "ExifTool", "url": "https://exiftool.org/", "description": "Read and write image metadata", "cost": "Free", "platform": "CLI", "tags": ["exif", "metadata", "image"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "FotoForensics", "url": "http://fotoforensics.com/", "description": "Image forensic analysis tool", "cost": "Free", "platform": "web", "tags": ["forensics", "image", "analysis"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "ImgOps", "url": "http://imgops.com/", "description": "Multi-tool image processing", "cost": "Free", "platform": "web", "tags": ["image", "processing", "tools"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "YouTube DataViewer", "url": "https://citizenevidence.amnestyusa.org/", "description": "Extract YouTube video metadata", "cost": "Free", "platform": "web", "tags": ["youtube", "metadata", "video"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "InVID Verification", "url": "https://www.invid-project.eu/", "description": "Video verification and fact-checking", "cost": "Free", "platform": "extension", "tags": ["video", "verify", "factcheck"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Online OCR", "url": "http://www.free-ocr.com/", "description": "Convert images to text (OCR)", "cost": "Free", "platform": "web", "tags": ["ocr", "image", "text"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Archive.org Videos", "url": "https://archive.org/details/movies", "description": "Internet Archive video collection", "cost": "Free", "platform": "web", "tags": ["archive", "video", "public"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Scribd", "url": "https://www.scribd.com/", "description": "Document library and publishing", "cost": "Freemium", "platform": "web", "tags": ["documents", "library", "publishing"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Picarta", "url": "https://picarta.ai/", "description": "AI-powered image geolocation", "cost": "Free", "platform": "web", "tags": ["geolocation", "image", "ai"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "people",
+      "title": "People Search Engines",
+      "icon": "fa-users",
+      "description": "Find people, public records, and background information",
+      "tags": ["people", "background", "identity"],
+      "count": 0,
+      "resources": [
+        { "name": "Pipl", "url": "https://pipl.com/", "description": "Comprehensive people search", "cost": "Freemium", "platform": "web", "tags": ["people", "search", "identity"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "ThatsThem", "url": "https://thatsthem.com/", "description": "Free people search and reverse lookup", "cost": "Free", "platform": "web", "tags": ["people", "search", "free"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Spokeo", "url": "https://www.spokeo.com/", "description": "People search and social network aggregation", "cost": "Freemium", "platform": "web", "tags": ["people", "social", "aggregator"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "BeenVerified", "url": "https://www.beenverified.com/", "description": "Background checks and people search", "cost": "Paid", "platform": "web", "tags": ["background", "people", "checks"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "TruthFinder", "url": "https://www.truthfinder.com/", "description": "Public records background check", "cost": "Paid", "platform": "web", "tags": ["background", "records", "people"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "WhitePages", "url": "https://www.whitepages.com/", "description": "US phone book and people directory", "cost": "Free", "platform": "web", "tags": ["people", "directory", "phone"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "FamilyTreeNow", "url": "https://www.familytreenow.com/", "description": "Genealogy and family tree research", "cost": "Free", "platform": "web", "tags": ["genealogy", "family", "records"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "PeekYou", "url": "http://www.peekyou.com/", "description": "People search and social media aggregation", "cost": "Free", "platform": "web", "tags": ["people", "social", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "True People Search", "url": "https://www.truepeoplesearch.com/", "description": "Free people search engine", "cost": "Free", "platform": "web", "tags": ["people", "free", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Fast People Search", "url": "https://www.fastpeoplesearch.com/", "description": "Free people search and address lookup", "cost": "Free", "platform": "web", "tags": ["people", "address", "free"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Webmii", "url": "http://webmii.com/", "description": "People information aggregator", "cost": "Free", "platform": "web", "tags": ["people", "aggregator", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Nuwber", "url": "https://nuwber.com/", "description": "People search with contact info", "cost": "Free", "platform": "web", "tags": ["people", "contact", "search"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "phone",
+      "title": "Phone Number Intelligence",
+      "icon": "fa-phone",
+      "description": "Reverse phone lookup, verification, and caller ID tools",
+      "tags": ["phone", "caller-id", "reverse-lookup"],
+      "count": 0,
+      "resources": [
+        { "name": "TrueCaller", "url": "https://www.truecaller.com/", "description": "Caller ID and spam detection", "cost": "Free", "platform": "mobile", "tags": ["caller-id", "spam", "phone"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "WhitePages Reverse Phone", "url": "https://www.whitepages.com/", "description": "Reverse phone number lookup", "cost": "Free", "platform": "web", "tags": ["phone", "reverse", "lookup"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "ThatsThem Reverse Phone", "url": "https://thatsthem.com/reverse-phone-lookup", "description": "Free reverse phone number lookup", "cost": "Free", "platform": "web", "tags": ["phone", "reverse", "free"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "SpyDialer", "url": "http://www.spydialer.com/", "description": "Reverse phone lookup and voicemail", "cost": "Free", "platform": "web", "tags": ["phone", "voicemail", "reverse"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "PhoneValidator", "url": "https://www.phonevalidator.com/", "description": "US phone number verification", "cost": "Free", "platform": "web", "tags": ["phone", "verify", "us"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "NumLookup", "url": "https://www.numlookup.com/", "description": "Free reverse phone lookup", "cost": "Free", "platform": "web", "tags": ["phone", "free", "lookup"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "USPhoneBook", "url": "https://www.usphonebook.com", "description": "US phone number directory", "cost": "Free", "platform": "web", "tags": ["phone", "us", "directory"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "PhoneInfoga", "url": "https://github.com/sundowndev/PhoneInfoga", "description": "Phone number OSINT investigation", "cost": "Free", "platform": "CLI", "tags": ["phone", "osint", "scan"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "geolocation",
+      "title": "Geolocation & Maps",
+      "icon": "fa-map-marker-alt",
+      "description": "Mapping tools, satellite imagery, GPS coordinates, and geospatial analysis",
+      "tags": ["maps", "satellite", "gps", "location"],
+      "count": 0,
+      "resources": [
+        { "name": "Google Earth", "url": "https://earth.google.com/", "description": "3D satellite imagery and mapping", "cost": "Free", "platform": "web", "tags": ["satellite", "3d", "mapping"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Google Maps", "url": "https://www.google.com/maps/", "description": "Worldwide mapping and navigation", "cost": "Free", "platform": "web", "tags": ["maps", "navigation", "streetview"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Bing Maps", "url": "http://www.bing.com/maps/", "description": "Microsoft mapping platform", "cost": "Free", "platform": "web", "tags": ["maps", "aerial", "microsoft"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "OpenStreetMap", "url": "https://www.openstreetmap.org/", "description": "Open-source collaborative world map", "cost": "Free", "platform": "web", "tags": ["maps", "open", "collaborative"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Wikimapia", "url": "http://wikimapia.org/", "description": "User-editable interactive map", "cost": "Free", "platform": "web", "tags": ["maps", "wiki", "collaborative"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "SunCalc", "url": "http://suncalc.net/", "description": "Sun position and shadow analysis", "cost": "Free", "platform": "web", "tags": ["sun", "shadow", "analysis"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "What3Words", "url": "https://what3words.com/", "description": "3-word address location system", "cost": "Free", "platform": "web", "tags": ["address", "location", "grid"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Zoom Earth", "url": "https://zoom.earth/", "description": "Live satellite imagery and weather", "cost": "Free", "platform": "web", "tags": ["satellite", "live", "weather"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "USGS EarthExplorer", "url": "https://earthexplorer.usgs.gov/", "description": "USGS satellite and aerial imagery", "cost": "Free", "platform": "web", "tags": ["satellite", "usgs", "aerial"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Sentinel Hub", "url": "https://www.sentinel-hub.com/", "description": "ESA satellite imagery browser", "cost": "Free", "platform": "web", "tags": ["satellite", "esa", "sentinel"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Historic Aerials", "url": "http://www.historicaerials.com/", "description": "Historical aerial photography", "cost": "Free", "platform": "web", "tags": ["history", "aerial", "photos"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "GPS Coordinates", "url": "https://www.gps-coordinates.net/", "description": "Find GPS coordinates of locations", "cost": "Free", "platform": "web", "tags": ["gps", "coordinates", "location"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Yandex Maps", "url": "https://yandex.com/maps/", "description": "Russian mapping service", "cost": "Free", "platform": "web", "tags": ["maps", "russia", "yandex"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "GeoNames", "url": "http://www.geonames.org/", "description": "Geographical database", "cost": "Free", "platform": "web", "tags": ["geography", "database", "places"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "search",
+      "title": "Search Engines",
+      "icon": "fa-search-plus",
+      "description": "Specialized search engines for OSINT investigations",
+      "tags": ["search", "web", "academic"],
+      "count": 0,
+      "resources": [
+        { "name": "Google Advanced Search", "url": "https://www.google.com/advanced_search", "description": "Advanced Google search operators", "cost": "Free", "platform": "web", "tags": ["google", "advanced", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Google Dorking (GHDB)", "url": "https://www.exploit-db.com/google-hacking-database", "description": "Google Hacking Database", "cost": "Free", "platform": "web", "tags": ["dorks", "google", "hacking"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "DuckDuckGo", "url": "https://duckduckgo.com/", "description": "Privacy-focused search engine", "cost": "Free", "platform": "web", "tags": ["privacy", "search", "anonymous"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "StartPage", "url": "https://www.startpage.com/", "description": "Private Google search results", "cost": "Free", "platform": "web", "tags": ["privacy", "google", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Yandex", "url": "https://yandex.com/", "description": "Russian search engine", "cost": "Free", "platform": "web", "tags": ["search", "russia", "yandex"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Baidu", "url": "http://www.baidu.com/", "description": "Chinese search engine", "cost": "Free", "platform": "web", "tags": ["search", "china", "baidu"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "SearXNG", "url": "https://searx.space/", "description": "Open-source metasearch engine", "cost": "Free", "platform": "web", "tags": ["metasearch", "open-source", "privacy"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Million Short", "url": "https://millionshort.com/", "description": "Search engine that filters top results", "cost": "Free", "platform": "web", "tags": ["search", "alternative", "filter"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "PublicWWW", "url": "https://publicwww.com/", "description": "Website source code search", "cost": "Freemium", "platform": "web", "tags": ["code", "search", "source"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "SearchCode", "url": "https://searchcode.com/", "description": "Source code search engine", "cost": "Free", "platform": "web", "tags": ["code", "search", "source"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Google Scholar", "url": "https://scholar.google.com/", "description": "Academic literature search", "cost": "Free", "platform": "web", "tags": ["academic", "research", "papers"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Google Trends", "url": "https://trends.google.com/", "description": "Search trends and popularity", "cost": "Free", "platform": "web", "tags": ["trends", "analytics", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Google Alerts", "url": "https://www.google.com/alerts", "description": "Track web mentions and keywords", "cost": "Free", "platform": "web", "tags": ["alerts", "monitoring", "keywords"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "arXiv", "url": "https://arxiv.org/", "description": "Preprint academic papers", "cost": "Free", "platform": "web", "tags": ["academic", "papers", "science"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Copyscape", "url": "https://www.copyscape.com/", "description": "Plagiarism checker and content search", "cost": "Freemium", "platform": "web", "tags": ["plagiarism", "content", "search"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "darkweb",
+      "title": "Dark Web Intelligence",
+      "icon": "fa-user-secret",
+      "description": "Tor, I2P, onion services, and dark web monitoring tools",
+      "tags": ["darkweb", "tor", "onion", "privacy"],
+      "count": 0,
+      "resources": [
+        { "name": "Tor Project", "url": "https://www.torproject.org/", "description": "Anonymous browsing network", "cost": "Free", "platform": "CLI", "tags": ["tor", "anonymous", "browser"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Ahmia", "url": "https://ahmia.fi/", "description": "Dark web search engine (clearnet)", "cost": "Free", "platform": "web", "tags": ["onion", "search", "darkweb"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "OnionScan", "url": "https://github.com/s-rah/onionscan", "description": "Onion service vulnerability scanner", "cost": "Free", "platform": "CLI", "tags": ["onion", "scan", "vulnerability"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Tor2Web", "url": "https://tor2web.org/", "description": "Access onion services without Tor", "cost": "Free", "platform": "web", "tags": ["tor", "gateway", "clearnet"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "I2P Anonymous Network", "url": "https://geti2p.net/", "description": "Anonymous peer-to-peer network", "cost": "Free", "platform": "CLI", "tags": ["i2p", "anonymous", "p2p"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "dark.fail", "url": "https://dark.fail/", "description": "Dark web site uptime monitoring", "cost": "Free", "platform": "web", "tags": ["darkweb", "uptime", "monitor"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Hunchly Dark Web", "url": "https://darkweb.hunch.ly/", "description": "Dark web investigation reports", "cost": "Free", "platform": "web", "tags": ["darkweb", "reports", "investigation"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "IACA Dark Web Tools", "url": "https://iaca-darkweb-tools.com/", "description": "Dark web investigation support", "cost": "Free", "platform": "web", "tags": ["darkweb", "investigation", "tools"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "crypto",
+      "title": "Cryptocurrency Intelligence",
+      "icon": "fa-coins",
+      "description": "Blockchain explorers, wallet tracking, and crypto transaction analysis",
+      "tags": ["crypto", "bitcoin", "blockchain", "forensics"],
+      "count": 0,
+      "resources": [
+        { "name": "Blockchain Explorer", "url": "https://www.blockchain.com/explorer", "description": "Bitcoin and crypto block explorer", "cost": "Free", "platform": "web", "tags": ["bitcoin", "blockchain", "explorer"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Etherscan", "url": "https://etherscan.io/", "description": "Ethereum blockchain explorer", "cost": "Free", "platform": "web", "tags": ["ethereum", "blockchain", "explorer"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "OXT", "url": "https://oxt.me/", "description": "Bitcoin transaction analysis", "cost": "Free", "platform": "web", "tags": ["bitcoin", "transaction", "analysis"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "WalletExplorer", "url": "https://www.walletexplorer.com/", "description": "Bitcoin wallet clustering", "cost": "Free", "platform": "web", "tags": ["bitcoin", "wallet", "clustering"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "BitRef", "url": "https://bitref.com/", "description": "Bitcoin address information", "cost": "Free", "platform": "web", "tags": ["bitcoin", "address", "info"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Blockchair", "url": "https://blockchair.com/", "description": "Multi-chain blockchain explorer", "cost": "Free", "platform": "web", "tags": ["blockchain", "multi-chain", "explorer"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Chainalysis", "url": "https://www.chainalysis.com/", "description": "Professional blockchain investigation", "cost": "Paid", "platform": "web", "tags": ["blockchain", "investigation", "forensics"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Crystal Blockchain", "url": "https://crystalblockchain.com/", "description": "Blockchain analytics platform", "cost": "Paid", "platform": "web", "tags": ["analytics", "blockchain", "compliance"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "CoinTracker", "url": "https://www.cointracker.io/", "description": "Portfolio tracking and tax reporting", "cost": "Freemium", "platform": "web", "tags": ["portfolio", "tax", "tracking"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Elliptic", "url": "https://www.elliptic.co/", "description": "Crypto compliance and investigation", "cost": "Paid", "platform": "web", "tags": ["compliance", "investigation", "crypto"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Bitcoin Who's Who", "url": "http://bitcoinwhoswho.com/", "description": "Bitcoin address reputation", "cost": "Free", "platform": "web", "tags": ["bitcoin", "reputation", "address"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "threat",
+      "title": "Threat Intelligence",
+      "icon": "fa-exclamation-triangle",
+      "description": "Cyber threat monitoring, IOC sharing, and malware analysis platforms",
+      "tags": ["threat", "intel", "ioc", "malware"],
+      "count": 0,
+      "resources": [
+        { "name": "VirusTotal", "url": "https://www.virustotal.com/", "description": "File and URL malware scanner", "cost": "Free", "platform": "web", "tags": ["malware", "scan", "ioc"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "AlienVault OTX", "url": "https://otx.alienvault.com/", "description": "Open threat intelligence exchange", "cost": "Free", "platform": "web", "tags": ["threat", "intel", "community"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "IBM X-Force", "url": "https://exchange.xforce.ibmcloud.com/", "description": "IBM threat intelligence platform", "cost": "Free", "platform": "web", "tags": ["threat", "intel", "ibm"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "MISP Project", "url": "https://www.misp-project.org/", "description": "Malware Information Sharing Platform", "cost": "Free", "platform": "CLI", "tags": ["ioc", "sharing", "threat"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Pulsedive", "url": "https://pulsedive.com/", "description": "Free threat intelligence platform", "cost": "Free", "platform": "web", "tags": ["threat", "intel", "free"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "ThreatMiner", "url": "https://www.threatminer.org/", "description": "Threat intelligence data mining", "cost": "Free", "platform": "web", "tags": ["threat", "data-mining", "intel"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Maltiverse", "url": "https://maltiverse.com/", "description": "Threat intelligence platform", "cost": "Free", "platform": "web", "tags": ["threat", "intel", "ioc"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Hybrid Analysis", "url": "https://www.hybrid-analysis.com/", "description": "Malware analysis sandbox", "cost": "Free", "platform": "web", "tags": ["malware", "sandbox", "analysis"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Any.Run", "url": "https://any.run/", "description": "Interactive malware analysis", "cost": "Freemium", "platform": "web", "tags": ["malware", "interactive", "sandbox"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "URLHaus", "url": "https://urlhaus.abuse.ch/", "description": "Malicious URL database", "cost": "Free", "platform": "web", "tags": ["url", "malicious", "database"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "PhishTank", "url": "https://www.phishtank.com/", "description": "Phishing URL database", "cost": "Free", "platform": "web", "tags": ["phishing", "url", "database"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "OpenPhish", "url": "https://openphish.com/", "description": "Phishing threat intelligence", "cost": "Free", "platform": "web", "tags": ["phishing", "intel", "feed"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Recorded Future", "url": "https://www.recordedfuture.com/", "description": "AI-driven threat intelligence", "cost": "Paid", "platform": "web", "tags": ["threat", "ai", "intel"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "MITRE ATT&CK", "url": "https://attack.mitre.org/", "description": "Adversarial tactics and techniques", "cost": "Free", "platform": "web", "tags": ["mitre", "attack", "framework"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "OSINT Frameworks & Tools",
+      "icon": "fa-tools",
+      "description": "Full OSINT frameworks, automation tools, and investigation platforms",
+      "tags": ["frameworks", "automation", "investigation"],
+      "count": 0,
+      "resources": [
+        { "name": "OSINT Framework", "url": "https://osintframework.com/", "description": "Comprehensive OSINT resource tree", "cost": "Free", "platform": "web", "tags": ["osint", "framework", "reference"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Maltego", "url": "https://www.maltego.com/", "description": "Link analysis and data visualization", "cost": "Freemium", "platform": "CLI", "tags": ["link-analysis", "graph", "osint"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "SpiderFoot", "url": "https://www.spiderfoot.net/", "description": "Automated OSINT reconnaissance", "cost": "Free", "platform": "CLI", "tags": ["osint", "automation", "recon"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Recon-ng", "url": "https://github.com/lanmaster53/recon-ng", "description": "Full-featured recon framework", "cost": "Free", "platform": "CLI", "tags": ["recon", "framework", "osint"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "theHarvester", "url": "https://github.com/laramies/theHarvester", "description": "Email, domain, and name intelligence", "cost": "Free", "platform": "CLI", "tags": ["osint", "gathering", "python"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "DataSploit", "url": "https://github.com/datasploit/datasploit", "description": "Automated OSINT framework", "cost": "Free", "platform": "CLI", "tags": ["osint", "automation", "framework"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Photon", "url": "https://github.com/s0md3v/Photon", "description": "Lightning-fast web crawler", "cost": "Free", "platform": "CLI", "tags": ["crawler", "osint", "python"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "IntelTechniques", "url": "https://inteltechniques.com/", "description": "OSINT tools and training platform", "cost": "Free", "platform": "web", "tags": ["tools", "training", "osint"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "IntelligenceX", "url": "https://intelx.io/", "description": "OSINT data search and archive", "cost": "Freemium", "platform": "web", "tags": ["osint", "search", "archive"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Shodan", "url": "https://www.shodan.io/", "description": "Internet intelligence search engine", "cost": "Freemium", "platform": "web", "tags": ["device", "search", "network"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "CyberChef", "url": "https://gchq.github.io/CyberChef/", "description": "The Cyber Swiss Army Knife", "cost": "Free", "platform": "web", "tags": ["encode", "decode", "crypto"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "archives",
+      "title": "Web Archives & Leaks",
+      "icon": "fa-archive",
+      "description": "Internet archives, cached pages, data leaks, and public datasets",
+      "tags": ["archive", "cache", "leaks", "datasets"],
+      "count": 0,
+      "resources": [
+        { "name": "Wayback Machine", "url": "https://archive.org/web/", "description": "Internet archive of the web", "cost": "Free", "platform": "web", "tags": ["archive", "history", "web"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Archive.today", "url": "https://archive.is/", "description": "Web page snapshot archive", "cost": "Free", "platform": "web", "tags": ["archive", "snapshot", "web"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Common Crawl", "url": "https://commoncrawl.org/", "description": "Open web crawl data", "cost": "Free", "platform": "web", "tags": ["crawl", "data", "open"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "CachedView", "url": "http://cachedview.com/", "description": "View cached web pages", "cost": "Free", "platform": "web", "tags": ["cache", "web", "view"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "WikiLeaks", "url": "https://wikileaks.org/", "description": "Whistleblower document archive", "cost": "Free", "platform": "web", "tags": ["leaks", "documents", "whistleblower"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "WikiLeaks Search", "url": "https://search.wikileaks.org/", "description": "Advanced WikiLeaks document search", "cost": "Free", "platform": "web", "tags": ["leaks", "search", "documents"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "UK Web Archive", "url": "https://www.webarchive.org.uk/", "description": "UK web archive", "cost": "Free", "platform": "web", "tags": ["archive", "uk", "web"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Library of Congress", "url": "https://www.loc.gov/", "description": "US Library of Congress digital collections", "cost": "Free", "platform": "web", "tags": ["library", "digital", "archive"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Databases.Today", "url": "https://databases.today/", "description": "Public database search", "cost": "Free", "platform": "web", "tags": ["database", "search", "public"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Anna's Archive", "url": "https://annas-archive.org/", "description": "Open source data archive", "cost": "Free", "platform": "web", "tags": ["archive", "open", "data"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Public & Business Records",
+      "icon": "fa-file-alt",
+      "description": "Government, court, property, patent, and business registration records",
+      "tags": ["records", "government", "court", "business"],
+      "count": 0,
+      "resources": [
+        { "name": "OpenCorporates", "url": "https://opencorporates.com/", "description": "Global company database", "cost": "Free", "platform": "web", "tags": ["companies", "global", "database"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Crunchbase", "url": "https://www.crunchbase.com/", "description": "Company intelligence and funding data", "cost": "Freemium", "platform": "web", "tags": ["companies", "funding", "startups"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "SEC EDGAR", "url": "https://www.sec.gov/edgar.shtml", "description": "US SEC corporate filings", "cost": "Free", "platform": "web", "tags": ["sec", "filings", "us"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "PACER", "url": "https://pacer.uscourts.gov/", "description": "US federal court records", "cost": "Paid", "platform": "web", "tags": ["court", "us", "federal"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "CourtListener", "url": "https://www.courtlistener.com/", "description": "Free legal opinion search", "cost": "Free", "platform": "web", "tags": ["legal", "court", "opinions"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Google Patents", "url": "https://patents.google.com/", "description": "Worldwide patent search", "cost": "Free", "platform": "web", "tags": ["patents", "search", "global"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "USPTO", "url": "https://www.uspto.gov/patents/search", "description": "US patent office search", "cost": "Free", "platform": "web", "tags": ["patents", "us", "trademark"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "OpenSecrets", "url": "https://www.opensecrets.org/", "description": "US political donations and lobbying", "cost": "Free", "platform": "web", "tags": ["politics", "donations", "us"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Companies House", "url": "https://beta.companieshouse.gov.uk/", "description": "UK company registration", "cost": "Free", "platform": "web", "tags": ["uk", "companies", "registry"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Bloomberg", "url": "https://www.bloomberg.com/", "description": "Financial and business news", "cost": "Freemium", "platform": "web", "tags": ["finance", "news", "markets"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Zillow", "url": "https://www.zillow.com/", "description": "US property records and valuations", "cost": "Free", "platform": "web", "tags": ["property", "real-estate", "us"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "FamilySearch", "url": "https://www.familysearch.org/", "description": "Genealogy and family history", "cost": "Free", "platform": "web", "tags": ["genealogy", "family", "history"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "VoterRecords", "url": "https://voterrecords.com/", "description": "US voter registration records", "cost": "Free", "platform": "web", "tags": ["voter", "us", "records"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "World Bank Data", "url": "https://datacatalog.worldbank.org/", "description": "Global development data", "cost": "Free", "platform": "web", "tags": ["global", "development", "economics"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "messaging",
+      "title": "Instant Messaging Analysis",
+      "icon": "fa-comments",
+      "description": "Telegram, Discord, WhatsApp, and other messaging platform investigation",
+      "tags": ["messaging", "telegram", "discord", "social"],
+      "count": 0,
+      "resources": [
+        { "name": "Telegram Web", "url": "https://web.telegram.org/", "description": "Telegram web client and search", "cost": "Free", "platform": "web", "tags": ["telegram", "messaging", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Discord", "url": "https://discord.com/", "description": "Discord server and user search", "cost": "Free", "platform": "web", "tags": ["discord", "chat", "community"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Skype Web", "url": "https://web.skype.com/", "description": "Skype web client", "cost": "Free", "platform": "web", "tags": ["skype", "messaging", "calls"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "WhatsApp Business", "url": "https://business.whatsapp.com/", "description": "WhatsApp business directory", "cost": "Free", "platform": "web", "tags": ["whatsapp", "business", "directory"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Signal", "url": "https://signal.org/", "description": "End-to-end encrypted messaging", "cost": "Free", "platform": "mobile", "tags": ["signal", "encryption", "privacy"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "forums",
+      "title": "Forums, Blogs & IRC",
+      "icon": "fa-comment-dots",
+      "description": "Forum search engines, blog directories, and IRC channel search",
+      "tags": ["forums", "blogs", "irc", "communities"],
+      "count": 0,
+      "resources": [
+        { "name": "BoardReader", "url": "http://boardreader.com/", "description": "Search engine for forums", "cost": "Free", "platform": "web", "tags": ["forums", "search", "discussions"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Google Groups", "url": "https://groups.google.com/", "description": "Google Groups discussion search", "cost": "Free", "platform": "web", "tags": ["groups", "discussions", "google"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Blog Search Engine", "url": "http://www.blogsearchengine.org/", "description": "Search blog posts", "cost": "Free", "platform": "web", "tags": ["blogs", "search", "posts"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Mibbit IRC Search", "url": "http://search.mibbit.com/", "description": "IRC channel search engine", "cost": "Free", "platform": "web", "tags": ["irc", "chat", "search"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "netsplit.de IRC", "url": "http://irc.netsplit.de/channels/search.php", "description": "IRC channel directory", "cost": "Free", "platform": "web", "tags": ["irc", "directory", "channels"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Reddit Search", "url": "https://www.reddit.com/search/", "description": "Search Reddit posts and comments", "cost": "Free", "platform": "web", "tags": ["reddit", "search", "discussions"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "translation",
+      "title": "Translation & Language",
+      "icon": "fa-language",
+      "description": "Translation services, OCR, and language analysis tools",
+      "tags": ["translation", "language", "ocr"],
+      "count": 0,
+      "resources": [
+        { "name": "Google Translate", "url": "https://translate.google.com/", "description": "Multi-language translation service", "cost": "Free", "platform": "web", "tags": ["translate", "multi-language", "google"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "DeepL", "url": "https://www.deepl.com/", "description": "AI-powered accurate translation", "cost": "Freemium", "platform": "web", "tags": ["translate", "ai", "accurate"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Microsoft Translator", "url": "https://www.bing.com/translator", "description": "Microsoft translation service", "cost": "Free", "platform": "web", "tags": ["translate", "microsoft", "bing"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Yandex Translate", "url": "https://translate.yandex.com/", "description": "Russian translation service", "cost": "Free", "platform": "web", "tags": ["translate", "russian", "yandex"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Reverso", "url": "https://www.reverso.net/", "description": "Translation and dictionary", "cost": "Free", "platform": "web", "tags": ["translate", "dictionary", "context"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Online OCR", "url": "http://www.free-ocr.com/", "description": "Image to text conversion", "cost": "Free", "platform": "web", "tags": ["ocr", "image", "text"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Urban Dictionary", "url": "https://www.urbandictionary.com/", "description": "User-submitted slang dictionary", "cost": "Free", "platform": "web", "tags": ["slang", "dictionary", "community"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "metadata",
+      "title": "Metadata Analysis",
+      "icon": "fa-info-circle",
+      "description": "EXIF data extraction, document metadata, and forensic file analysis",
+      "tags": ["metadata", "exif", "forensics", "documents"],
+      "count": 0,
+      "resources": [
+        { "name": "ExifTool", "url": "https://exiftool.org/", "description": "Universal metadata reader/writer", "cost": "Free", "platform": "CLI", "tags": ["exif", "metadata", "perl"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Jeffrey's EXIF Viewer", "url": "http://exif.regex.info/", "description": "Online EXIF data viewer", "cost": "Free", "platform": "web", "tags": ["exif", "viewer", "online"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "FotoForensics", "url": "http://fotoforensics.com/", "description": "Image forensics and metadata", "cost": "Free", "platform": "web", "tags": ["forensics", "image", "analysis"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Metagoofil", "url": "http://www.edge-security.com/metagoofil.php", "description": "Document metadata extraction", "cost": "Free", "platform": "CLI", "tags": ["metadata", "documents", "extract"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "FOCA", "url": "https://github.com/ElevenPaths/FOCA", "description": "Document metadata analysis", "cost": "Free", "platform": "CLI", "tags": ["metadata", "documents", "analysis"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "GeoSetter", "url": "http://www.geosetter.de/", "description": "Geodata editing and viewing", "cost": "Free", "platform": "CLI", "tags": ["geodata", "exif", "editing"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "xeuledoc", "url": "https://github.com/Malfrats/xeuledoc", "description": "Google Docs metadata extraction", "cost": "Free", "platform": "CLI", "tags": ["gdocs", "metadata", "extract"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "mobile",
+      "title": "Mobile Emulation & Testing",
+      "icon": "fa-mobile-alt",
+      "description": "Mobile device emulators and app analysis tools",
+      "tags": ["mobile", "emulator", "testing"],
+      "count": 0,
+      "resources": [
+        { "name": "BrowserStack", "url": "https://www.browserstack.com/", "description": "Cross-browser mobile testing", "cost": "Paid", "platform": "web", "tags": ["browser", "testing", "mobile"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Genymotion", "url": "https://www.genymotion.com/", "description": "Android emulator for testing", "cost": "Freemium", "platform": "CLI", "tags": ["android", "emulator", "testing"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "BlueStacks", "url": "https://www.bluestacks.com/", "description": "Android emulator for PC", "cost": "Free", "platform": "CLI", "tags": ["android", "emulator", "gaming"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Responsinator", "url": "http://www.responsinator.com/", "description": "Responsive design testing", "cost": "Free", "platform": "web", "tags": ["responsive", "testing", "design"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "malware",
+      "title": "Malware Analysis",
+      "icon": "fa-virus",
+      "description": "Malware scanning, sandboxing, and threat research tools",
+      "tags": ["malware", "sandbox", "analysis", "reverse"],
+      "count": 0,
+      "resources": [
+        { "name": "VirusTotal", "url": "https://www.virustotal.com/", "description": "Multi-engine file/URL scanner", "cost": "Free", "platform": "web", "tags": ["scan", "malware", "url"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Hybrid Analysis", "url": "https://www.hybrid-analysis.com/", "description": "Automated malware analysis", "cost": "Free", "platform": "web", "tags": ["malware", "automated", "analysis"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Any.Run", "url": "https://any.run/", "description": "Interactive malware sandbox", "cost": "Freemium", "platform": "web", "tags": ["malware", "interactive", "sandbox"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Joe Sandbox", "url": "https://www.joesandbox.com/", "description": "Deep malware analysis", "cost": "Freemium", "platform": "web", "tags": ["malware", "deep", "analysis"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Cuckoo Sandbox", "url": "https://cuckoosandbox.org/", "description": "Open-source malware analysis", "cost": "Free", "platform": "CLI", "tags": ["malware", "open-source", "sandbox"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Malware Bazaar", "url": "https://bazaar.abuse.ch/", "description": "Malware sample database", "cost": "Free", "platform": "web", "tags": ["malware", "samples", "database"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "YARA", "url": "https://virustotal.github.io/yara/", "description": "Malware identification rules", "cost": "Free", "platform": "CLI", "tags": ["yara", "rules", "malware"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Ghidra", "url": "https://ghidra-sre.org/", "description": "NSA reverse engineering framework", "cost": "Free", "platform": "CLI", "tags": ["reverse", "engineering", "nsa"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "MalShare", "url": "https://malshare.com/", "description": "Malware sample sharing", "cost": "Free", "platform": "web", "tags": ["malware", "sharing", "samples"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "exploits",
+      "title": "Exploits & Vulnerabilities",
+      "icon": "fa-bug",
+      "description": "CVE databases, exploit repositories, and vulnerability research",
+      "tags": ["exploits", "cve", "vulnerability", "security"],
+      "count": 0,
+      "resources": [
+        { "name": "Exploit-DB", "url": "https://www.exploit-db.com/", "description": "Public exploit repository", "cost": "Free", "platform": "web", "tags": ["exploits", "database", "public"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "CVE MITRE", "url": "https://cve.mitre.org/", "description": "Common Vulnerabilities and Exposures", "cost": "Free", "platform": "web", "tags": ["cve", "vulnerability", "database"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "NVD NIST", "url": "https://nvd.nist.gov/", "description": "US National Vulnerability Database", "cost": "Free", "platform": "web", "tags": ["vulnerability", "nist", "database"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Packet Storm", "url": "https://packetstormsecurity.com/", "description": "Security advisories and exploits", "cost": "Free", "platform": "web", "tags": ["security", "advisories", "exploits"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "CVE Details", "url": "https://www.cvedetails.com/", "description": "CVE vulnerability details", "cost": "Free", "platform": "web", "tags": ["cve", "details", "vulnerability"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "OWASP", "url": "https://owasp.org/", "description": "Web application security community", "cost": "Free", "platform": "web", "tags": ["owasp", "security", "web"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "MITRE ATT&CK", "url": "https://attack.mitre.org/", "description": "Adversary tactics and techniques", "cost": "Free", "platform": "web", "tags": ["mitre", "attack", "threat"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "SecurityFocus", "url": "https://www.securityfocus.com/", "description": "Vulnerability and threat database", "cost": "Free", "platform": "web", "tags": ["vulnerability", "threat", "database"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Default Passwords DB", "url": "https://cirt.net/passwords", "description": "Default device password database", "cost": "Free", "platform": "web", "tags": ["passwords", "default", "database"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI Tools for OSINT",
+      "icon": "fa-robot",
+      "description": "AI assistants, language models, and machine learning tools for investigation",
+      "tags": ["ai", "llm", "machine-learning", "automation"],
+      "count": 0,
+      "resources": [
+        { "name": "ChatGPT", "url": "https://chat.openai.com/", "description": "AI-powered conversational assistant", "cost": "Freemium", "platform": "web", "tags": ["ai", "chat", "research"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Perplexity AI", "url": "https://www.perplexity.ai/", "description": "AI search engine with citations", "cost": "Free", "platform": "web", "tags": ["ai", "search", "citations"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Claude", "url": "https://claude.ai/", "description": "Anthropic's AI assistant", "cost": "Free", "platform": "web", "tags": ["ai", "assistant", "analysis"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Hugging Face", "url": "https://huggingface.co/", "description": "AI model repository and community", "cost": "Free", "platform": "web", "tags": ["ai", "models", "community"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Google Gemini", "url": "https://gemini.google.com/", "description": "Google's AI assistant", "cost": "Free", "platform": "web", "tags": ["ai", "google", "assistant"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Transportation Tracking",
+      "icon": "fa-plane",
+      "description": "Flight tracking, vessel monitoring, satellite tracking, and vehicle records",
+      "tags": ["tracking", "flights", "vessels", "vehicles"],
+      "count": 0,
+      "resources": [
+        { "name": "FlightRadar24", "url": "https://www.flightradar24.com/", "description": "Live flight tracking", "cost": "Free", "platform": "web", "tags": ["flights", "tracking", "live"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "ADS-B Exchange", "url": "https://globe.adsbexchange.com/", "description": "Crowdsourced flight tracking", "cost": "Free", "platform": "web", "tags": ["flights", "ads-b", "crowdsourced"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "MarineTraffic", "url": "https://www.marinetraffic.com/", "description": "Live vessel tracking", "cost": "Free", "platform": "web", "tags": ["vessels", "marine", "tracking"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "VesselFinder", "url": "https://www.vesselfinder.com/", "description": "Vessel tracking and maritime data", "cost": "Free", "platform": "web", "tags": ["vessels", "maritime", "tracking"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "N2YO Satellite Tracking", "url": "https://www.n2yo.com/", "description": "Real-time satellite tracking", "cost": "Free", "platform": "web", "tags": ["satellite", "tracking", "space"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "VINCheck", "url": "https://www.nicb.org/vincheck", "description": "Free VIN theft check", "cost": "Free", "platform": "web", "tags": ["vin", "vehicle", "theft"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "OpenRailwayMap", "url": "https://www.openrailwaymap.org/", "description": "Global railway infrastructure map", "cost": "Free", "platform": "web", "tags": ["railway", "map", "infrastructure"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Track-Trace", "url": "https://www.track-trace.com/", "description": "Multi-carrier package tracking", "cost": "Free", "platform": "web", "tags": ["tracking", "packages", "logistics"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "dating",
+      "title": "Dating App Investigation",
+      "icon": "fa-heart",
+      "description": "Search and investigate dating profiles across popular platforms",
+      "tags": ["dating", "profiles", "social"],
+      "count": 0,
+      "resources": [
+        { "name": "Tinder", "url": "https://tinder.com/", "description": "Tinder dating platform", "cost": "Freemium", "platform": "mobile", "tags": ["dating", "profiles", "swipe"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Bumble", "url": "https://bumble.com/", "description": "Bumble dating app", "cost": "Freemium", "platform": "mobile", "tags": ["dating", "profiles", "women-first"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "OkCupid", "url": "https://www.okcupid.com/", "description": "OkCupid dating platform", "cost": "Freemium", "platform": "web", "tags": ["dating", "profiles", "matching"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Hinge", "url": "https://hinge.co/", "description": "Hinge dating app", "cost": "Freemium", "platform": "mobile", "tags": ["dating", "profiles", "relationships"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Plenty of Fish", "url": "https://www.pof.com/", "description": "Free dating platform", "cost": "Free", "platform": "web", "tags": ["dating", "free", "profiles"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Ashley Madison", "url": "https://www.ashleymadison.com/", "description": "Extramarital dating platform", "cost": "Paid", "platform": "web", "tags": ["dating", "discreet", "profiles"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "classifieds",
+      "title": "Classified Ads",
+      "icon": "fa-list",
+      "description": "Search and monitor classified advertisement platforms",
+      "tags": ["classifieds", "ads", "marketplace"],
+      "count": 0,
+      "resources": [
+        { "name": "Craigslist", "url": "https://www.craigslist.org/", "description": "Global classified advertisements", "cost": "Free", "platform": "web", "tags": ["classifieds", "ads", "local"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "eBay", "url": "https://www.ebay.com/", "description": "Online auction and marketplace", "cost": "Free", "platform": "web", "tags": ["auction", "marketplace", "shopping"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Facebook Marketplace", "url": "https://www.facebook.com/marketplace/", "description": "Facebook local marketplace", "cost": "Free", "platform": "web", "tags": ["marketplace", "local", "facebook"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "OfferUp", "url": "https://offerup.com/", "description": "Local buying and selling", "cost": "Free", "platform": "web", "tags": ["marketplace", "local", "buy-sell"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "SearchTempest", "url": "https://www.searchtempest.com/", "description": "Multi-site Craigslist search", "cost": "Free", "platform": "web", "tags": ["craigslist", "search", "aggregator"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Kijiji", "url": "http://www.kijiji.ca/", "description": "Canadian classifieds", "cost": "Free", "platform": "web", "tags": ["classifieds", "canada", "local"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "encoding",
+      "title": "Encoding & Decryption",
+      "icon": "fa-code",
+      "description": "String encoding, hash analysis, decryption tools, and code beautifiers",
+      "tags": ["encoding", "hashing", "crypto", "decoding"],
+      "count": 0,
+      "resources": [
+        { "name": "CyberChef", "url": "https://gchq.github.io/CyberChef/", "description": "Universal encoding/decoding tool", "cost": "Free", "platform": "web", "tags": ["encode", "decode", "crypto", "gchq"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Base64 Decode", "url": "https://www.base64decode.org/", "description": "Base64 decoding tool", "cost": "Free", "platform": "web", "tags": ["base64", "decode", "encoding"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Hash Analyzer", "url": "https://www.tunnelsup.com/hash-analyzer/", "description": "Identify hash types", "cost": "Free", "platform": "web", "tags": ["hash", "identify", "analysis"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "JS Beautifier", "url": "https://jsbeautifier.org/", "description": "JavaScript code formatter", "cost": "Free", "platform": "web", "tags": ["javascript", "beautify", "code"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Hashes.org", "url": "https://hashes.org/", "description": "Hash lookup and cracking", "cost": "Free", "platform": "web", "tags": ["hash", "lookup", "cracking"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "opsec",
+      "title": "Operational Security",
+      "icon": "fa-lock",
+      "description": "Privacy tools, anonymous browsing, VPN testing, and persona creation",
+      "tags": ["opsec", "privacy", "anonymous", "security"],
+      "count": 0,
+      "resources": [
+        { "name": "Tor Browser", "url": "https://www.torproject.org/", "description": "Anonymous web browser", "cost": "Free", "platform": "CLI", "tags": ["tor", "anonymous", "browser"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Tails OS", "url": "https://tails.boum.org/", "description": "Amnesic privacy-focused OS", "cost": "Free", "platform": "CLI", "tags": ["os", "privacy", "live"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Have I Been Pwned", "url": "https://haveibeenpwned.com/", "description": "Data breach exposure check", "cost": "Free", "platform": "web", "tags": ["breach", "email", "security"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "ProtonMail", "url": "https://protonmail.com/", "description": "Encrypted email service", "cost": "Freemium", "platform": "web", "tags": ["email", "encrypted", "privacy"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Signal", "url": "https://signal.org/", "description": "Encrypted messaging app", "cost": "Free", "platform": "mobile", "tags": ["messaging", "encrypted", "privacy"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Privacy Guides", "url": "https://www.privacyguides.org/", "description": "Privacy tool recommendations", "cost": "Free", "platform": "web", "tags": ["privacy", "guides", "tools"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "IPLeak.net", "url": "https://ipleak.net/", "description": "IP and DNS leak detection", "cost": "Free", "platform": "web", "tags": ["ip", "dns", "leak"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "BrowserLeaks", "url": "https://browserleaks.com/", "description": "Browser fingerprinting tests", "cost": "Free", "platform": "web", "tags": ["browser", "fingerprint", "privacy"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Fake Name Generator", "url": "https://www.fakenamegenerator.com/", "description": "Generate realistic fake identities", "cost": "Free", "platform": "web", "tags": ["identity", "fake", "generator"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Just Delete Me", "url": "https://justdeleteme.xyz/", "description": "Account deletion directory", "cost": "Free", "platform": "web", "tags": ["privacy", "delete", "accounts"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "documentation",
+      "title": "Evidence Capture & Documentation",
+      "icon": "fa-camera",
+      "description": "Web capture tools, evidence preservation, and investigation documentation",
+      "tags": ["evidence", "capture", "documentation", "forensics"],
+      "count": 0,
+      "resources": [
+        { "name": "Hunchly", "url": "https://www.hunch.ly/", "description": "Automated web investigation capture", "cost": "Paid", "platform": "extension", "tags": ["capture", "investigation", "automated"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Archive.today", "url": "https://archive.is/", "description": "Web page snapshot preservation", "cost": "Free", "platform": "web", "tags": ["archive", "snapshot", "web"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Wayback Machine", "url": "https://archive.org/web/", "description": "Internet Archive historical snapshots", "cost": "Free", "platform": "web", "tags": ["archive", "history", "web"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "ShareX", "url": "https://getsharex.com/", "description": "Screen capture and file sharing", "cost": "Free", "platform": "CLI", "tags": ["screenshot", "capture", "sharing"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Greenshot", "url": "https://getgreenshot.org/", "description": "Lightweight screenshot tool", "cost": "Free", "platform": "CLI", "tags": ["screenshot", "capture", "lightweight"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "HTTrack", "url": "https://www.httrack.com/", "description": "Website downloader for offline analysis", "cost": "Free", "platform": "CLI", "tags": ["download", "offline", "website"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Timeline JS3", "url": "https://timeline.knightlab.com/", "description": "Create interactive timelines", "cost": "Free", "platform": "web", "tags": ["timeline", "visualization", "interactive"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "BatchGeo", "url": "https://batchgeo.com/", "description": "Map data visualization", "cost": "Freemium", "platform": "web", "tags": ["maps", "visualization", "data"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    },
+    {
+      "id": "training",
+      "title": "OSINT Training & Education",
+      "icon": "fa-graduation-cap",
+      "description": "Courses, guides, games, and community resources for OSINT learning",
+      "tags": ["training", "education", "courses", "guides"],
+      "count": 0,
+      "resources": [
+        { "name": "Bellingcat", "url": "https://www.bellingcat.com/", "description": "Citizen investigation techniques", "cost": "Free", "platform": "web", "tags": ["investigation", "guides", "community"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "OSINT Curious", "url": "https://osintcurio.us/", "description": "OSINT community and podcast", "cost": "Free", "platform": "web", "tags": ["community", "podcast", "osint"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "IntelTechniques", "url": "https://inteltechniques.com/", "description": "OSINT tools and training by Michael Bazzell", "cost": "Paid", "platform": "web", "tags": ["training", "books", "tools"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "SANS SEC487", "url": "https://www.sans.org/sec487", "description": "SANS OSINT training course", "cost": "Paid", "platform": "web", "tags": ["course", "sans", "certification"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Trace Labs", "url": "https://www.tracelabs.org/", "description": "OSINT for missing persons", "cost": "Free", "platform": "web", "tags": ["missing", "persons", "community"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "GeoGuessr", "url": "https://www.geoguessr.com/", "description": "Geolocation practice game", "cost": "Freemium", "platform": "web", "tags": ["game", "geolocation", "practice"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "OSINT Dojo", "url": "https://www.osintdojo.com/", "description": "OSINT training and resources", "cost": "Free", "platform": "web", "tags": ["training", "resources", "beginner"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "SANS FOR578", "url": "https://www.sans.org/cyber-security-courses/cyber-threat-intelligence/", "description": "Cyber threat intelligence course", "cost": "Paid", "platform": "web", "tags": ["course", "threat", "intel"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "OSINT Combine", "url": "https://www.osintcombine.com/", "description": "OSINT tools and training platform", "cost": "Free", "platform": "web", "tags": ["tools", "training", "platform"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "Google Dorking (GHDB)", "url": "https://www.exploit-db.com/google-hacking-database", "description": "Google Hacking Database", "cost": "Free", "platform": "web", "tags": ["dorks", "google", "search"], "status": "active", "last_checked": "2026-01-15" }
+      ]
+    }
+  ]
+}
