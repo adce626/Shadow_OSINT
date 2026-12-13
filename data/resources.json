@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "last_updated": "2026-06-18",
+  "last_updated": "2026-12-13",
   "total_resources": 0,
   "categories": [
     {
@@ -14,7 +14,7 @@
         { "name": "WhatsMyName", "url": "https://whatsmyname.app/", "description": "Universal username search across multiple platforms", "cost": "Free", "platform": "web", "tags": ["username", "search"], "status": "active", "last_checked": "2026-01-15" },
         { "name": "Namechk", "url": "https://namechk.com/", "description": "Check username availability across social networks", "cost": "Free", "platform": "web", "tags": ["username", "availability"], "status": "active", "last_checked": "2026-01-15" },
         { "name": "NameCheckr", "url": "https://www.namecheckr.com/", "description": "Username availability checker", "cost": "Free", "platform": "web", "tags": ["username", "check"], "status": "active", "last_checked": "2026-01-15" },
-        { "name": "UserSearch", "url": "https://usersearch.org/", "description": "Social media user search engine", "cost": "Free", "platform": "web", "tags": ["username", "social"], "status": "active", "last_checked": "2026-01-15" },
+        { "name": "UserSearch", "url": "https://usersearch.com/", "description": "Username, email and phone research with premium OSINT data from multiple providers in one platform. Some username checks need no account; full access requires an account and premium data is paid.", "cost": "Freemium", "platform": "web", "tags": ["username", "social"], "status": "active", "last_checked": "2026-12-13" },
         { "name": "Check Usernames", "url": "http://checkusernames.com/", "description": "Check username availability", "cost": "Free", "platform": "web", "tags": ["username", "check"], "status": "active", "last_checked": "2026-01-15" },
         { "name": "Instant Username Search", "url": "https://instantusername.com/", "description": "Real-time username search across platforms", "cost": "Free", "platform": "web", "tags": ["username", "realtime"], "status": "active", "last_checked": "2026-01-15" },
         { "name": "Keybase", "url": "https://keybase.io/", "description": "Identity verification and encrypted communication", "cost": "Free", "platform": "web", "tags": ["identity", "encryption", "verify"], "status": "active", "last_checked": "2026-01-15" },
